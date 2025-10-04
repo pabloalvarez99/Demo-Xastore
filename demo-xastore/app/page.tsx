@@ -18,16 +18,10 @@ export default function Home() {
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-8">
           <Link
-            href="/login"
+            href="/dashboard"
             className="px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
           >
-            Iniciar Sesión
-          </Link>
-          <Link
-            href="/dashboard"
-            className="px-8 py-4 bg-white/10 hover:bg-white/20 text-white font-medium rounded-lg transition duration-200 border border-white/20"
-          >
-            Ir al Dashboard
+            Ver Dashboard
           </Link>
         </div>
 
