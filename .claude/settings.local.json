@@ -8,7 +8,9 @@
       "Bash(npm run build:*)",
       "Bash(cat:*)",
       "Bash(del middleware.ts)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)"
     ],
     "deny": [],
     "ask": []
