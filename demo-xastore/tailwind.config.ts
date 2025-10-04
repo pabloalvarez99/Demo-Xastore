@@ -12,6 +12,15 @@ const config: Config = {
         background: "var(--background)",
         foreground: "var(--foreground)",
       },
+      backdropBlur: {
+        xs: '2px',
+      },
+      backgroundColor: {
+        'glass': 'rgba(0, 0, 0, 0.3)',
+      },
+      borderColor: {
+        'glass': 'rgba(255, 255, 255, 0.1)',
+      },
     },
   },
   plugins: [],
