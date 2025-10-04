@@ -10,7 +10,8 @@
       "Bash(del middleware.ts)",
       "Bash(git add:*)",
       "Bash(git commit:*)",
-      "Bash(git push:*)"
+      "Bash(git push:*)",
+      "Read(//c/Users/Pablo Figueroa/Pictures/Screenshots/**)"
     ],
     "deny": [],
     "ask": []
