@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { AuthProvider } from "@/components/auth/AuthProvider";
 import Header from "@/components/ui/Header";
 
 export const metadata: Metadata = {
@@ -16,12 +15,10 @@ export default function RootLayout({
   return (
     <html lang="es">
       <body className="antialiased">
-        <AuthProvider>
-          <Header />
-          <main className="pt-16 min-h-screen">
-            {children}
-          </main>
-        </AuthProvider>
+        <Header />
+        <main className="pt-16 min-h-screen">
+          {children}
+        </main>
       </body>
     </html>
   );
