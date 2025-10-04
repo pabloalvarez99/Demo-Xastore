@@ -11,7 +11,8 @@
       "Bash(git add:*)",
       "Bash(git commit:*)",
       "Bash(git push:*)",
-      "Read(//c/Users/Pablo Figueroa/Pictures/Screenshots/**)"
+      "Read(//c/Users/Pablo Figueroa/Pictures/Screenshots/**)",
+      "Bash(git config:*)"
     ],
     "deny": [],
     "ask": []
